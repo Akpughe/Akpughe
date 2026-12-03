@@ -23,4 +23,4 @@ Based in Nigeria · shipping across web, mobile and AI.
 
 ### Find me
 
-[Website](https://davak.vercel.app) · [X / @davak_01](https://x.com/davak_01) · [nuton.app](https://nuton.app)
+[Website](https://davak.site) · [X / @davak_01](https://x.com/davak_01) · [nuton.app](https://nuton.app)
